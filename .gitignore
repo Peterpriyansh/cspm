@@ -1,0 +1,23 @@
+﻿# Dependencies & build outputs
+node_modules/
+**/node_modules/
+target/
+**/target/
+dist/
+**/dist/
+bin/
+
+# Environment & secrets
+.env
+**/.env
+*.pem
+*.key
+
+# Archives & IDE files
+*.zip
+.project
+.classpath
+.settings/
+.idea/
+.vscode/
+*.log
